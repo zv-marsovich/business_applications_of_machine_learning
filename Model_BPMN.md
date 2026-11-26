@@ -23,8 +23,6 @@ flowchart TD
     OPT -->|параметры, метрики, артефакты| MF[Мониторинг качества:<br/>MLflow, эксперимент car_price_prediction_optuna]
 ```
 
-> Диаграмма выполнена в Mermaid и отображается в любом Markdown-редакторе с поддержкой Mermaid (GitHub, VS Code, Obsidian). Альтернатива: сгенерировать PNG через [mermaid.live](https://mermaid.live) и приложить изображение.
-
 ## Краткое описание
 
 **Какую задачу в процессе решает модель:**
